@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Shoes</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Urban Shoes</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="login.html">Inicio de Sesión</a></li>
+                <li><a href="registro.html">Regístrate</a></li>
+                <li><a href="carrito.html">Carrito 🛒</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Encuentra el par perfecto</h2>
+            <p>Las mejores marcas de zapatos deportivos y casuales para cualquier ocasión.</p>
+            <button onclick="location.href='productos.html'">Comprar Ahora</button>
+        </div>
+    </section>
+
+    <section class="productos">
+        <h2>Productos Destacados</h2>
+        <div class="contenedor">
+            <div class="card">
+                <img src="img/1.jpg" alt="Nike Air Max">
+                <h3>Nike Air Max</h3>
+                <p>$420.000 COP</p>
+                <button onclick="agregarCarrito('Nike Air Max', 420000)">Agregar al carrito</button>
+            </div>
+
+            <div class="card">
+                <img src="img/2.jpg" alt="Adidas Forum">
+                <h3>Adidas Forum</h3>
+                <p>$390.000 COP</p>
+                <button onclick="agregarCarrito('Adidas Forum', 390000)">Agregar al carrito</button>
+            </div>
+
+            <div class="card">
+                <img src="img/3.webp" alt="Puma RS-X">
+                <h3>Puma RS-X</h3>
+                <p>$350.000 COP</p>
+                <button onclick="agregarCarrito('Puma RS-X', 350000)">Agregar al carrito</button>
+            </div>
+
+            <div class="card">
+                <img src="img/4.jpg" alt="New Balance 550">
+                <h3>New Balance 550</h3>
+                <p>$480.000 COP</p>
+                <button onclick="agregarCarrito('New Balance 550', 480000)">Agregar al carrito</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Urban Shoes | Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Vinculación del script corregido -->
+    <script src="script.js"></script>
+</body>
+</html>

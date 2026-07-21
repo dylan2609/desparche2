@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Productos - Urban Shoes</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Urban Shoes</h1>
+        <nav>
+            <a href="index.html">Inicio</a> | 
+            <a href="carrito.html">Carrito 🛒</a>
+        </nav>
+    </header>
+
+    <section class="productos">
+        <h2>Catálogo</h2>
+        <div class="contenedor">
+            <div class="card">
+                <img src="img/d.webp" alt="Nike Air Max">
+                <h3>Nike Air Max</h3>
+                <p>$420.000</p>
+                <button onclick="agregarCarrito('Nike Air Max', 420000)">Agregar al carrito</button>
+            </div>
+
+            <div class="card">
+                <img src="img/a.webp" alt="Adidas Forum">
+                <h3>Adidas Forum</h3>
+                <p>$390.000</p>
+                <button onclick="agregarCarrito('Adidas Forum', 390000)">Agregar al carrito</button>
+            </div>
+
+            <div class="card">
+                <img src="img/b.webp" alt="Puma RS-X">
+                <h3>Puma RS-X</h3>
+                <p>$350.000</p>
+                <button onclick="agregarCarrito('Puma RS-X', 350000)">Agregar al carrito</button>
+            </div>
+
+            <div class="card">
+                <img src="img/c.webp" alt="New Balance 550">
+                <h3>New Balance 550</h3>
+                <p>$480.000</p>
+                <button onclick="agregarCarrito('New Balance 550', 480000)">Agregar al carrito</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
